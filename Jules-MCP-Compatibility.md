@@ -8,4 +8,4 @@ Known upstream-sensitive areas:
 - createTime cursor
 - Error mapping
 
-See CHANGELOG.md for implementation history.
+See [API-Compatibility-History](https://github.com/codex-corp/jules-mcp-server-cloudflare/wiki/API-Compatibility-History) for implementation history.
